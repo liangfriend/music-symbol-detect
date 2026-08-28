@@ -8,7 +8,7 @@ uv run train
 
 ## 启动 HTTP 服务
 
-默认地址：`http://127.0.0.1:8005`
+默认地址：`http://127.0.0.1:12348`
 
 ```powershell
 .\serve.ps1
